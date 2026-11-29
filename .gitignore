@@ -1,0 +1,6 @@
+.hp_venv/
+**/__pycache__/
+data/master_healthcare.csv
+data/master_with_index.csv
+*.pyc
+.env
