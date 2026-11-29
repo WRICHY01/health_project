@@ -1,0 +1,361 @@
+{
+  "1_acute_care_shock": {
+    "icu_occupancy_by_phase": {
+      "Acute Pandemic": 81.81,
+      "Post-Pandemic": 72.15,
+      "Pre-Pandemic": 72.31,
+      "Recovery": 76.28
+    },
+    "top_5_countries_icu_jump": {
+      "Egypt": 19.86,
+      "Nigeria": 18.35,
+      "Netherlands": 17.05,
+      "Ethiopia": 17.02,
+      "Rwanda": 16.32
+    },
+    "worst_ed_4hr_quarter": {
+      "quarter": "2022 Q3",
+      "ed_4hr_pct": 64.64
+    },
+    "respiratory_illness_by_phase": {
+      "Acute Pandemic": 10.69,
+      "Post-Pandemic": 8.86,
+      "Pre-Pandemic": 8.88,
+      "Recovery": 9.38
+    }
+  },
+  "2_elective_backlog": {
+    "overall_mean_wait_2019_vs_2021": {
+      "2019": 9.43,
+      "2021": 17.71
+    },
+    "country_change_summary": {
+      "median_change_weeks": 7.78,
+      "min_change_weeks": 1.2,
+      "max_change_weeks": 21.58
+    },
+    "uk_vs_eu_elective_wait_yearly": {
+      "UK": {
+        "2018": 7.75,
+        "2019": 7.8,
+        "2020": 11.91,
+        "2021": 13.85,
+        "2022": 15.08,
+        "2023": 15.76,
+        "2024": 15.49
+      },
+      "EU_Members": {
+        "2018": 8.91,
+        "2019": 8.92,
+        "2020": 13.4,
+        "2021": 19.2,
+        "2022": 14.89,
+        "2023": 12.6,
+        "2024": 11.49
+      }
+    },
+    "nordic_germany_post2021_available": [
+      "Denmark",
+      "Finland",
+      "Germany",
+      "Norway",
+      "Sweden"
+    ]
+  },
+  "3_health_spending": {
+    "overall_mean_usd": {
+      "UK": 4781.2,
+      "EU_Members": 5537.09
+    },
+    "yearly_mean_usd": {
+      "UK": {
+        "2018": 4295.27,
+        "2019": 4437.0,
+        "2020": 4605.12,
+        "2021": 4773.21,
+        "2022": 4924.96,
+        "2023": 5126.15,
+        "2024": 5306.67
+      },
+      "EU_Members": {
+        "2018": 4974.77,
+        "2019": 5157.01,
+        "2020": 5335.77,
+        "2021": 5519.39,
+        "2022": 5728.57,
+        "2023": 5917.72,
+        "2024": 6126.4
+      }
+    }
+  },
+  "4_workforce_strain": {
+    "burnout_by_year": {
+      "2018": 58.06,
+      "2019": 60.07,
+      "2020": 65.53,
+      "2021": 69.18,
+      "2022": 72.26,
+      "2023": 67.6,
+      "2024": 63.68
+    },
+    "peak_burnout": {
+      "year": 2022,
+      "score": 72.26
+    },
+    "vacancy_vs_burnout_pearson_r": 0.5798,
+    "uk_vs_eu_vacancy_rate": {
+      "UK": {
+        "2018": 9.22,
+        "2019": 9.92,
+        "2020": 12.2,
+        "2021": 14.65,
+        "2022": 16.68,
+        "2023": 14.36,
+        "2024": 13.59
+      },
+      "EU_Members": {
+        "2018": 6.3,
+        "2019": 6.54,
+        "2020": 7.58,
+        "2021": 8.98,
+        "2022": 9.68,
+        "2023": 8.49,
+        "2024": 7.16
+      }
+    },
+    "uk_vs_other_high_income_burnout": {
+      "UK": {
+        "2018": 59.33,
+        "2019": 61.87,
+        "2020": 67.66,
+        "2021": 70.77,
+        "2022": 74.1,
+        "2023": 72.18,
+        "2024": 69.85
+      },
+      "Other_High_Income": {
+        "2018": 58.06,
+        "2019": 59.87,
+        "2020": 65.57,
+        "2021": 69.47,
+        "2022": 72.22,
+        "2023": 67.43,
+        "2024": 63.42
+      }
+    }
+  },
+  "5_disease_trends": {
+    "cardiovascular_by_who_region_yearly": {
+      "2018": {
+        "African Region": 2.59,
+        "Eastern Mediterranean Region": 6.06,
+        "European Region": 10.32,
+        "Region of the Americas": 8.2,
+        "South-East Asia Region": 4.45,
+        "Western Pacific Region": 8.84
+      },
+      "2019": {
+        "African Region": 2.71,
+        "Eastern Mediterranean Region": 6.2,
+        "European Region": 10.48,
+        "Region of the Americas": 8.34,
+        "South-East Asia Region": 4.59,
+        "Western Pacific Region": 9.0
+      },
+      "2020": {
+        "African Region": 2.86,
+        "Eastern Mediterranean Region": 6.33,
+        "European Region": 10.61,
+        "Region of the Americas": 8.51,
+        "South-East Asia Region": 4.86,
+        "Western Pacific Region": 9.1
+      },
+      "2021": {
+        "African Region": 2.99,
+        "Eastern Mediterranean Region": 6.5,
+        "European Region": 10.76,
+        "Region of the Americas": 8.63,
+        "South-East Asia Region": 5.03,
+        "Western Pacific Region": 9.27
+      },
+      "2022": {
+        "African Region": 3.13,
+        "Eastern Mediterranean Region": 6.62,
+        "European Region": 10.92,
+        "Region of the Americas": 8.8,
+        "South-East Asia Region": 5.19,
+        "Western Pacific Region": 9.44
+      },
+      "2023": {
+        "African Region": 3.28,
+        "Eastern Mediterranean Region": 6.75,
+        "European Region": 11.06,
+        "Region of the Americas": 8.95,
+        "South-East Asia Region": 5.39,
+        "Western Pacific Region": 9.6
+      },
+      "2024": {
+        "African Region": 3.43,
+        "Eastern Mediterranean Region": 6.86,
+        "European Region": 11.21,
+        "Region of the Americas": 9.1,
+        "South-East Asia Region": 5.6,
+        "Western Pacific Region": 9.68
+      }
+    },
+    "diabetes_by_who_region_yearly": {
+      "2018": {
+        "African Region": 4.44,
+        "Eastern Mediterranean Region": 20.82,
+        "European Region": 6.16,
+        "Region of the Americas": 10.51,
+        "South-East Asia Region": 9.72,
+        "Western Pacific Region": 6.99
+      },
+      "2019": {
+        "African Region": 4.56,
+        "Eastern Mediterranean Region": 20.8,
+        "European Region": 6.27,
+        "Region of the Americas": 10.61,
+        "South-East Asia Region": 9.86,
+        "Western Pacific Region": 7.12
+      },
+      "2020": {
+        "African Region": 4.68,
+        "Eastern Mediterranean Region": 21.0,
+        "European Region": 6.38,
+        "Region of the Americas": 10.75,
+        "South-East Asia Region": 9.99,
+        "Western Pacific Region": 7.23
+      },
+      "2021": {
+        "African Region": 4.8,
+        "Eastern Mediterranean Region": 21.06,
+        "European Region": 6.5,
+        "Region of the Americas": 10.84,
+        "South-East Asia Region": 10.1,
+        "Western Pacific Region": 7.34
+      },
+      "2022": {
+        "African Region": 4.94,
+        "Eastern Mediterranean Region": 21.19,
+        "European Region": 6.62,
+        "Region of the Americas": 10.97,
+        "South-East Asia Region": 10.22,
+        "Western Pacific Region": 7.5
+      },
+      "2023": {
+        "African Region": 5.07,
+        "Eastern Mediterranean Region": 21.35,
+        "European Region": 6.76,
+        "Region of the Americas": 11.05,
+        "South-East Asia Region": 10.37,
+        "Western Pacific Region": 7.62
+      },
+      "2024": {
+        "African Region": 5.18,
+        "Eastern Mediterranean Region": 21.48,
+        "European Region": 6.85,
+        "Region of the Americas": 11.18,
+        "South-East Asia Region": 10.49,
+        "Western Pacific Region": 7.71
+      }
+    },
+    "cancer_incidence_by_income_group_yearly": {
+      "2018": {
+        "High income": 664.93,
+        "Low income": 77.14,
+        "Lower middle income": 86.26,
+        "Upper middle income": 239.02
+      },
+      "2019": {
+        "High income": 668.91,
+        "Low income": 74.87,
+        "Lower middle income": 85.76,
+        "Upper middle income": 242.38
+      },
+      "2020": {
+        "High income": 672.42,
+        "Low income": 74.03,
+        "Lower middle income": 87.08,
+        "Upper middle income": 243.88
+      },
+      "2021": {
+        "High income": 676.22,
+        "Low income": 71.64,
+        "Lower middle income": 87.91,
+        "Upper middle income": 246.59
+      },
+      "2022": {
+        "High income": 680.23,
+        "Low income": 71.33,
+        "Lower middle income": 88.4,
+        "Upper middle income": 249.46
+      },
+      "2023": {
+        "High income": 684.01,
+        "Low income": 69.57,
+        "Lower middle income": 88.96,
+        "Upper middle income": 250.85
+      },
+      "2024": {
+        "High income": 688.49,
+        "Low income": 68.45,
+        "Lower middle income": 89.94,
+        "Upper middle income": 254.26
+      }
+    }
+  },
+  "top_10_strained_systems": [
+    {
+      "country_name": "United Kingdom",
+      "system_name": "United Kingdom Region 05",
+      "strain_index": 51.34
+    },
+    {
+      "country_name": "China",
+      "system_name": "China Region 04",
+      "strain_index": 48.75
+    },
+    {
+      "country_name": "United Kingdom",
+      "system_name": "United Kingdom Region 07",
+      "strain_index": 48.08
+    },
+    {
+      "country_name": "Ethiopia",
+      "system_name": "Ethiopia Region 01",
+      "strain_index": 47.43
+    },
+    {
+      "country_name": "United Kingdom",
+      "system_name": "United Kingdom Region 12",
+      "strain_index": 46.66
+    },
+    {
+      "country_name": "Malawi",
+      "system_name": "Malawi Region 02",
+      "strain_index": 46.44
+    },
+    {
+      "country_name": "India",
+      "system_name": "India Region 01",
+      "strain_index": 46.03
+    },
+    {
+      "country_name": "France",
+      "system_name": "France Region 07",
+      "strain_index": 45.62
+    },
+    {
+      "country_name": "United Kingdom",
+      "system_name": "United Kingdom Region 08",
+      "strain_index": 45.44
+    },
+    {
+      "country_name": "Brazil",
+      "system_name": "Brazil Region 04",
+      "strain_index": 45.31
+    }
+  ]
+}
