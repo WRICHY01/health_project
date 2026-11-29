@@ -1,0 +1,34 @@
+{
+  "target": "elective_wait_weeks",
+  "selected_model": "RandomForestRegressor",
+  "train_rows": 4748,
+  "test_rows": 1188,
+  "all_model_benchmarks": {
+    "LinearRegression": {
+      "mae_weeks": 2.575,
+      "r2_score": 0.4462
+    },
+    "RandomForestRegressor": {
+      "mae_weeks": 1.317,
+      "r2_score": 0.836
+    },
+    "GradientBoostingRegressor": {
+      "mae_weeks": 1.787,
+      "r2_score": 0.7334
+    }
+  },
+  "winner_metrics": {
+    "mae_weeks": 1.317,
+    "r2_score": 0.836
+  },
+  "top_drivers_importance": {
+    "health_spend_per_capita_usd": 0.2489,
+    "pandemic_phase_Pre-Pandemic": 0.2232,
+    "beds_per_1000": 0.1327,
+    "nurses_per_1000": 0.0915,
+    "doctors_per_1000": 0.0642,
+    "icu_occupancy_pct": 0.0484,
+    "respiratory_illness_pct": 0.0478,
+    "burnout_index": 0.0423
+  }
+}
